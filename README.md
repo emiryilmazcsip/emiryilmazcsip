@@ -133,27 +133,3 @@ I'm a **third-year Cybersecurity & Political Science student at Rochester Instit
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=plastic&logo=supabase&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=plastic&logo=cisco&logoColor=white)
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=plastic&logo=windowsterminal&logoColor=white)
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=emiryilmazcsip&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="Emir's GitHub statistics" height="180" />
-  <img src="https://streak-stats.demolab.com/?user=emiryilmazcsip&theme=dark&hide_border=false" alt="Emir's GitHub contribution streak" height="180" />
-  <br />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=emiryilmazcsip&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Emir's top languages" height="180" />
-</div>
-
-
-<div align="center">
-  <strong>Build. Break down. Understand. Defend.</strong>
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=emiryilmazcsip&label=PROFILE%20VIEWS&color=0e9d71&style=flat-square" alt="Profile views" />
-</div>
-
-
-<!---
-emiryilmazcsip/emiryilmazcsip is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
